@@ -29,9 +29,10 @@ do
 
    sudo touch /home/user1/homework/homework1
 
-  echo "My Answers" > /home/user1/homework/homework1
+   sudo echo "My Answers" > /home/user1/homework/homework1
+
+   echo "Successfully created homework1 and added 'My Answers' "
  
- 
+   sudo ln /home/user1/homework/homework1 /home/user2/homework/homework1
 
-
-
+   echo "Hard Link from user1 to user2"
